@@ -10,9 +10,9 @@
  *
  * Learn more at https://developers.cloudflare.com/workers/
  */
-const BITNAMI_REPOSITORY_URL = 'https://charts.bitnami.com';
+const BITNAMI_REPOSITORY_URL = 'https://repo.broadcom.com/bitnami-files/index.yaml';
 const DOCKER_REGISTRY = 'registry-1.docker.io';
-const MIRRIR_REGISTRY = 'docker.eastcoal.tech';
+const MIRRIR_REGISTRY = 'docker.1ms.run';
 
 export default {
 	async fetch(request, env, ctx): Promise<Response> {
